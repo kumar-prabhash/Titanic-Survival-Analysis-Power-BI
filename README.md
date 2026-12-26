@@ -53,9 +53,20 @@ This project focuses on analyzing the Titanic passenger dataset using Microsoft 
 - Dashboard Development
 - Data Visualization
 - Business Intelligence
+## Dashboard Preview
+![Titanic Dashboard](Screenshot%20(35).png)
 
-👨‍💻 Author
+## Survival Analysis
+![Titanic Analysis](Screenshot%20(48).png)
 
-Power BI Data Analytics Project
+## Additional Visualization
+![Titanic Visualization](Screenshot%20(49).png)
 
-Thank you for visiting my project!
+## Project Objective
+To analyze Titanic passenger data and identify patterns related to passenger survival.
+
+## Author
+Prabhash Kumar
+
+LinkedIn: https://www.linkedin.com/in/prabhashkumar-/
+GitHub: https://github.com/kumar-prabhash
